@@ -1,0 +1,79 @@
+PulseNet/
+├── classes/                     # Toutes les classes PHP
+│   ├── Database.php             # Connexion PDO
+│   ├── User.php                 # Entité utilisateur
+│   ├── UserRepository.php       # Requêtes utilisateurs
+│   ├── Post.php                 # Entité publication
+│   ├── PostRepository.php       # Gestion des publications (likes, commentaires, repartages)
+│   ├── Forum.php                # Entité forum
+│   ├── ForumRepository.php      # Gestion fils de discussion et votes
+│   ├── AuthService.php          # Login, inscription, sessions
+│   ├── AdminService.php         # Modération, bannissements, certification
+│   ├── UploadService.php        # Gestion sécurisée uploads images/videos
+│   └── Notification.php         # Gestion notifications (likes, commentaires, abonnements)
+│
+├── config/
+│   └── config.php               # Paramètres généraux (DB, chemins, clés)
+│
+├── includes/                    # Fichiers inclus dans plusieurs pages
+│   ├── functions.php            # Fonctions utilitaires
+│   ├── session.php              # Gestion de session et check login
+│   ├── check_admin.php          # Vérifie si l’utilisateur est admin
+│   ├── check_banned.php         # Vérifie si l’utilisateur est banni
+│   ├── get_profile.php          # Récupération profil d’un utilisateur
+│   ├── get_post.php             # Récupération d’une publication et commentaires
+│   └── pagination.php           # Fonctions pour pagination (feed, forum)
+│
+├── public/                      # Pages accessibles via navigateur
+│   ├── index.php                # Page d’accueil / redirection
+│   ├── login.php
+│   ├── register.php
+│   ├── feed.php                 # Fil social
+│   ├── post.php                 # Page dédiée à une publication avec commentaires
+│   ├── forum.php                # Forum principal
+│   ├── actualite.php            # Publications certifiées
+│   ├── profile.php              # Profil utilisateur / auteur / certifié
+│   ├── 404.php                  # Page erreur 404
+│   ├── banned.php               # Page bannissement
+│   ├── search.php               # Recherche utilisateurs / publications / fils
+│   ├── getFile.php              # Sert fichiers uploadés (images/videos)
+│   ├── admin/                   # Tableau de bord admin
+│   │   ├── index.php
+│   │   ├── users.php
+│   │   ├── posts.php
+│   │   ├── forum.php
+│   │   └── settings.php
+│   └── assets/
+│       ├── css/
+│       │   ├── style.css
+│       │   ├── feed.css
+│       │   ├── forum.css
+│       │   └── admin.css
+│       ├── js/
+│       │   ├── app.js
+│       │   ├── auth.js
+│       │   ├── feed.js
+│       │   ├── forum.js
+│       │   ├── upload.js
+│       │   ├── notifications.js
+│       │   └── admin.js
+│       └── images/              # Logos, icônes, images publiques
+│
+├── uploads/                     # Dossier sécurisé pour uploads
+│   ├── images/
+│   ├── videos/
+│   └── .htaccess                # Interdit tout accès direct
+│
+├── private/                     # Non accessible par le navigateur
+│   └── logs/                    # Logs serveur et erreurs
+│
+├── templates/                   # Templates HTML réutilisables
+│   ├── header.php
+│   ├── footer.php
+│   ├── navbar.php
+│   ├── sidebar.php
+│   └── notifications.php        # Template notifications
+│
+├── README.md
+├── .gitignore
+└── composer.json (optionnel)
